@@ -1,14 +1,13 @@
-// import { Image } from "react-bootstrap";
-// import aboutImg from "../assets/car1.jpg";
+import vedio from "../assets/55710-503971797.mp4"
 
 const AboutUs = () => {
   return (
     <div className="bg-[#8b786a] py-16">
       <section className="flex flex-col lg:flex-row items-center justify-center gap-8 px-6 lg:px-20">
-        {/* IMAGE */}
-        {/* <div className="flex-1">
-          <Image src={aboutImg} className="w-full object-cover rounded-lg shadow-lg" />
-        </div> */}
+        {/* vedio */}
+        <video className="rounded-xl" width="600" autoPlay loop muted>
+        <source src={vedio} type="video/mp4" />
+      </video>
 
         {/* TEXT */}
         <div className="flex-1 text-white">

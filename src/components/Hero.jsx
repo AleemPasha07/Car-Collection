@@ -1,21 +1,25 @@
 import { Image } from "react-bootstrap";
 import sideCar from "../assets/sideCar.jpg";
 import offer from "../assets/offer.jpg";
-import car7 from "../assets/car7.jpg";
+// import car7 from "../assets/car7.jpg";
 import car1 from "../assets/car1.jpg";
 import car2 from "../assets/car2.jpg";
 import car3 from "../assets/car3.jpg";
 import car4 from "../assets/car4.jpg";
 import car5 from "../assets/car5.jpg";
 import car6 from "../assets/car6.jpg";
+import Crausol from "./Crausol";
 
 const Hero = () => {
   return (
     <div className="overflow-x-hidden">
       {/* HERO BANNER */}
       <section className="hero w-full">
-        <div className="flex justify-center w-full">
+        {/* <div className="flex justify-center w-full">
           <Image src={car7} className="w-full object-cover" />
+        </div> */}
+        <div className="">
+        <Crausol />
         </div>
       </section>
 
