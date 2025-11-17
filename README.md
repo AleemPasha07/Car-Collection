@@ -1,16 +1,59 @@
-# React + Vite
+**🚗 SilverCabs – Car Rental & Services Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Built with React + Vite + TailwindCSS**
 
-Currently, two official plugins are available:
+Welcome to SilverCabs, a modern and responsive car rental platform.
+This project showcases premium UI, optimized performance, and a seamless user experience.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+✨ Features
 
-## React Compiler
+Fully responsive modern UI
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Auto-scrolling image carousel
 
-## Expanding the ESLint configuration
+Car fleet showcase
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Car rental & service details
+
+Contact and About sections
+
+Smooth animations
+
+Mobile navigation drawer
+
+Clean and scalable component structure
+
+🛠 Tech Stack
+
+React.js
+
+Vite
+
+TailwindCSS
+
+React-Bootstrap
+
+Vercel / GitHub Deployment Ready
+
+📂 Project Structure
+src/
+ ├── assets/
+ ├── components/
+ ├── pages/
+ ├── App.jsx
+ └── main.jsx
+
+ 🚀 Installation & Setup
+1) Clone the repository
+git clone https://github.com/YOUR-USERNAME/YOUR-REPO-NAME.git
+
+2) Install dependencies
+npm install
+
+3) Run the development server
+npm run dev
+
+
+Your app will be live at:
+
+http://localhost:5173
